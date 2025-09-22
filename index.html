@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Based Traffic System Prototype</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    
+    <header>
+        <div class="logo">AI-Based Smart Traffic System</div>
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#prototype">Live Prototype</a></li>
+                <li><a href="#features">Key Features</a></li>
+                <li><a href="#Dashboard">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <img src="" alt="AI Traffic Management System">
+            <div class="hero-overlay">
+                <h1>Experience the Future of Urban Mobility</h1>
+                <p>AI-powered traffic solutions for smarter, safer, and more efficient cities.</p>
+            </div>
+        </section>
+
+        <section id="overview" class="content-section">
+            <h2>What is AI Smart Traffic?</h2>
+            <p>Our AI-based traffic system leverages advanced computer vision and machine learning to analyze real-time traffic flow, predict congestion, and dynamically adjust traffic signals for optimal city mobility. This prototype demonstrates key functionalities.</p>
+            <img src="image/4.png" alt="Traffic Flow Visualization" class="medium-image">
+            </section>
+
+        <section id="how-it-works" class="content-section">
+            <h2>How Our System Works</h2>
+            <div class="how-it-works-grid">
+                <div class="step">
+                    <h3>1. Real-time Data Capture</h3>
+                    <p>High-definition cameras positioned at intersections continuously monitor traffic in all directions.</p>
+                    <img src="image/1.jpeg" alt="Multi-directional Camera Capture" class="small-image">
+                </div>
+                <div class="step">
+                    <h3>2. AI-Powered Analysis</h3>
+                    <p>Our AI model instantly detects vehicles, pedestrians, and traffic signs, assessing traffic density and speed in real-time.</p>
+                    <img src="image/2.jpeg" alt="AI Detection Overlay" class="small-image">
+                </div>
+                <div class="step">
+                    <h3>3. Dynamic Optimization</h3>
+                    <p>Based on analysis, the system intelligently controls traffic lights and suggests optimal routes to minimize congestion and reduce travel times.</p>
+                    <img src="image/3.jpeg" alt="Data Flow and Route Optimization" class="small-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="prototype" class="content-section">
+            <h2>Live Prototype Demo</h2>
+            <p>Watch our AI system in action (simulated output on Dashboard).</p>
+            <div class="prototype-container">
+                <div class="video-feed">
+                    <h3>Simulated Camera Feed</h3>
+                    <video id="prototype-video" controls autoplay loop muted>
+                        <source src="image/vedio.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    </div>
+                <div class="analytics-panel">
+                    <h3>Real-time Analytics </h3>
+                    <p><strong>Current Congestion:</strong> <span id="congestion-status">Moderate</span></p>
+                    <p><strong>Vehicles Detected (N-S):</strong> <span id="vehicles-ns">45</span></p>
+                    <p><strong>Vehicles Detected (E-W):</strong> <span id="vehicles-ew">80</span></p>
+                    <p><strong>Traffic Light Status:</strong> <span id="traffic-light-status">N-S Green (20s)</span></p>
+                    <button onclick="updatePrototypeData()">Click for Dashboard</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="content-section">
+            <h2>Key Features</h2>
+            <ul>
+                <li>Real-time Vehicle & Pedestrian Detection</li>
+                <li>Dynamic Traffic Light Control</li>
+                <li>Congestion Prediction & Avoidance</li>
+                <li>Emergency Vehicle Prioritization (Future)</li>
+                <li>Environmental Impact Monitoring (Future)</li>
+            </ul>
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; Team Samadhan All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script> </body>
+</html>
